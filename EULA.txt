@@ -23,7 +23,7 @@ Unless the Author has given you written permission, you may not:
   g) use the Software, its name or its logo to build, brand or promote another product.
 
 4. YOUR DATA
-The Software stores the information you enter only on your own computer, in your own user account, except for data that you choose to sync with Google. If you connect Google Calendar, Google Classroom or Gmail, the Software exchanges data directly between your computer and Google, using your own Google account. Google handles that data under its own terms of service and privacy policy. The Author does not collect, receive or have access to your data in either case. You are responsible for backing up your data.
+The Software stores the information you enter only on your own computer, in your own user account, except for data that you choose to sync with Google. If you connect Google Calendar or Google Classroom, the Software exchanges data directly between your computer and Google, using your own Google account. Google handles that data under its own terms of service and privacy policy. The Author does not collect, receive or have access to your data in either case. You are responsible for backing up your data.
 
 5. UPDATES
 The Author may publish new versions but has no obligation to provide updates, support or maintenance. Each version is covered by the agreement included with it.

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planova privacy policy</title>
+<meta name="description" content="How Planova accesses, uses, stores and deletes your data, including Google Calendar and Google Classroom data.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="icon.png" alt="">Planova</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="privacy.html" aria-current="page">Privacy policy</a>
+  </nav>
+</header>
+<main>
+<h1>Planova privacy policy</h1>
+<p class="soft">Last updated: 24 December 2026</p>
+<p class="lead">Planova keeps your data on your own computer. It has no server, no ads and no tracking, and it never sells or shares your data.</p>
+<p>This policy covers the Planova app for Windows, made by Adem Manai, and this website.</p>
+
+<h2>Data you enter in Planova</h2>
+<p>Your courses, tasks, sessions, exams, notes and settings are stored in your Windows user folder, in <code>%APPDATA%\Planova</code>. The developer can't see them. Planova sends no usage statistics or crash reports.</p>
+
+<h2>Google data</h2>
+<p>Connecting Google is optional. You sign in on Google's own page in your browser, so Planova never sees your password. It only asks for the services you select:</p>
+<div class="scroll"><table>
+<thead><tr><th>Google permission</th><th>What Planova accesses</th><th>What it is used for</th></tr></thead>
+<tbody>
+<tr><td>Your account<br><code>openid</code>, <code>email</code></td><td>Email address and Google account ID</td><td>Show which account is connected and keep the data of different accounts apart</td></tr>
+<tr><td>Calendar events<br><code>calendar.events</code></td><td>Events in the calendars you select: title, description, location, date, time and link</td><td>Show events next to your plan and avoid planning over them. Create, change and delete events when you ask for it or switch on automatic sync</td></tr>
+<tr><td>Calendar list<br><code>calendar.calendarlist.readonly</code></td><td>Name, color, time zone and your access level for each calendar</td><td>Let you choose which calendars to show and which one to add events to</td></tr>
+<tr><td>Classroom courses<br><code>classroom.courses.readonly</code></td><td>Course name, section, description, room and link</td><td>List your courses and match them to your Planova courses</td></tr>
+<tr><td>Your Classroom work<br><code>classroom.coursework.me.readonly</code></td><td>Your own assignments: title, description, due date, points, submission status and grade</td><td>Show assignments, import the ones you choose as tasks, and tell you when a deadline changes</td></tr>
+</tbody></table></div>
+<p>Google's replies can contain other details, such as the guests of an event. Planova does not store those.</p>
+<p>Classroom access is read-only. For Calendar, the title, time and notes of the sessions, exams and deadlines you add to Google Calendar are sent to Google, where Google's own privacy policy applies.</p>
+
+<h3>Gmail</h3>
+<p>Planova does not request access to Gmail. Version 1.0.0 and earlier versions could read Gmail if you connected it with your own Google Cloud client. They kept the sender, subject, a short preview and the dates they found on your computer, not the full emails. Disconnecting removes this data as described below.</p>
+
+<h3>How Google data is stored and protected</h3>
+<ul>
+  <li>Google data is stored on your computer, in the same folder as your other Planova data.</li>
+  <li>The keys that keep you signed in to Google are encrypted with Windows' own data protection. They are never included in backups or exports.</li>
+  <li>Data travels directly between your computer and Google over an encrypted connection.</li>
+  <li>Backups and exports that you or Planova make also contain the Google data shown in the app at that moment. They are not encrypted, so keep them somewhere safe.</li>
+</ul>
+
+<h3>No sale, no sharing, no ads</h3>
+<p>Your Google data is only used for the features described above. It is not sold, and it is not shared with anyone. It is not used for advertising, credit decisions or training AI models. The developer does not receive it and nobody but you can read it through Planova.</p>
+<div class="note"><p>Planova's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></div>
+
+<h2>Disconnect and delete your data</h2>
+<h3>Disconnect Google</h3>
+<ol>
+  <li>In Planova, open <strong>Settings</strong>, then <strong>Integrations</strong>, and choose <strong>Disconnect</strong>.</li>
+  <li>Keep <strong>Also revoke Planova's access</strong> on to end the permission at Google.</li>
+  <li>Keep <strong>Forget cached Google data</strong> on to delete the downloaded events and Classroom lists from your computer.</li>
+</ol>
+<p>The saved sign-in is always deleted. You can also remove Planova's access in your <a href="https://myaccount.google.com/permissions">Google account</a>.</p>
+<p>These stay after you disconnect: tasks and sessions you imported, events already in Google Calendar, the sync history (up to 3,000 entries, which can contain event titles and your email address), and backups made earlier. You can delete imported items and events one by one.</p>
+<h3>Delete everything</h3>
+<p>Disconnect Google first, close Planova, then delete the folder <code>%APPDATA%\Planova</code>. Also delete exports, and backups if you chose another folder for them. If you used the app under its old name, Adem Flow, the folder <code>%APPDATA%\Adem Flow</code> can still hold a copy of your older data.</p>
+<p>Until you delete it, your data stays on your computer. The developer holds no copy, so there is nothing to request or delete elsewhere.</p>
+
+<h2>This website and downloads</h2>
+<p>This website sets no cookies and uses no analytics. GitHub hosts the website and the downloads and may log technical data such as your IP address, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>Changes are published on this page with a new date. If a new version of Planova uses Google data in a new way, the app will ask for your consent first.</p>
+
+<h2>Contact</h2>
+<!-- CONTACT: replace or extend this once a contact address for Planova has been chosen. -->
+<p>For questions about privacy, open an issue on the <a href="https://github.com/ademmanai-lgt/planova-app/issues">Planova issues page</a>. It is public, so please leave out personal information.</p>
+</main>
+<footer>
+  © 2026 Adem Manai · <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/ademmanai-lgt/planova-app/blob/main/EULA.txt">License agreement</a> · <a href="https://github.com/ademmanai-lgt/planova-app/issues">Contact</a><br>
+  Google Calendar and Google Classroom are trademarks of Google LLC. Planova is not made or endorsed by Google.
+</footer>
+</body>
+</html>

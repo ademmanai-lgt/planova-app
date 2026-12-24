@@ -20,7 +20,7 @@ Planova was called Adem Flow until version 0.2.4.
 - **Statistics** from your own study records.
 - **Reminders** for sessions, deadlines and exams, with quiet hours.
 - **Backups:** automatic and manual, with restore, export and import.
-- **Google Calendar, Classroom and Gmail** (optional, see below).
+- **Google Calendar and Classroom** (optional, see below).
 
 ## Screenshots
 
@@ -41,7 +41,7 @@ Windows SmartScreen may show this warning because Planova is not code-signed. If
 To check the file, run this in PowerShell in your download folder and compare the result with the SHA-256 in the release notes:
 
 ```powershell
-Get-FileHash .\Planova-1.0.0-win-x64-portable.zip
+Get-FileHash .\Planova-1.0.1-win-x64-portable.zip
 ```
 
 ### Updating
@@ -52,22 +52,26 @@ Close Planova, extract the new version and run it. Your data is kept in `%APPDAT
 
 ## Google (optional)
 
-Planova can show, edit and delete your Google Calendar events, import Classroom assignments and spot dates in Gmail. Classroom and Gmail access is read-only.
+Planova can show, edit and delete your Google Calendar events and import your Classroom assignments. Classroom access is read-only.
 
-**You need your own Google Cloud client.** This version doesn't include one:
+Open **Settings > Integrations**, choose the services and click **Connect Google account**. You sign in on Google's own page.
 
-1. In the [Google Cloud console](https://console.cloud.google.com/), create a project and enable the Google Calendar, Classroom or Gmail API, whichever you want to use.
+**Google has not reviewed Planova yet.** Until then, only people the developer has added as test users can sign in this way, and Google asks them to reconnect every 7 days.
+
+If you are not a test user, you can use your own Google Cloud client:
+
+1. In the [Google Cloud console](https://console.cloud.google.com/), create a project and enable the Google Calendar API, the Classroom API or both.
 2. Set up the OAuth consent screen and add your own address as a test user.
 3. Create an OAuth client ID of type **Desktop app**.
-4. In Planova, open **Settings > Integrations > Use your own Google Cloud client (advanced)** and paste the client ID and secret.
-
-Keep the client secret to yourself. While your Google project is in Testing mode, Google asks you to reconnect every 7 days.
+4. In Planova, open **Settings > Integrations > Advanced: use your own Google Cloud client** and paste the client ID and secret.
 
 The Google features have been tested with a simulated Google server, but **not yet with a real Google account**. Try them with a throwaway event first.
 
+Planova no longer uses Gmail. If you connected it in 1.0.0, disconnect Google with **Also revoke** switched on, then connect again.
+
 ## Privacy
 
-Your data stays on your computer, except what you choose to sync with Google Calendar, Classroom or Gmail. Planova then talks directly to Google, and Google's own terms apply. Planova has no server of its own and collects nothing. Your Google sign-in is stored encrypted on your computer.
+Your data stays on your computer, except what you choose to sync with Google Calendar or Classroom. Planova then talks directly to Google, and Google's own terms apply. Planova has no server of its own and collects nothing. Your Google sign-in is stored encrypted on your computer. The full privacy policy is in [docs/privacy.html](docs/privacy.html).
 
 ## License
 
