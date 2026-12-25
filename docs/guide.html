@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planova guide: install, connect Google, back up</title>
+<meta name="description" content="How to install Planova on Windows, connect Google Calendar and Classroom, back up your data and fix common problems.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="icon.png" alt="">Planova</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="guide.html" aria-current="page">Guide</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="get" href="https://github.com/ademmanai-lgt/planova-app/releases/download/v1.0.1/Planova-1.0.1-win-x64-portable.zip">Download</a>
+  </nav>
+</header>
+<main>
+<h1>Planova guide</h1>
+<p class="lead">Install Planova, set it up, connect Google and keep your data safe.</p>
+<a class="button" href="https://github.com/ademmanai-lgt/planova-app/releases/download/v1.0.1/Planova-1.0.1-win-x64-portable.zip">Download Planova 1.0.1</a>
+<p class="soft">Zip file, 137 MB. Windows 10 or 11, 64-bit.</p>
+<ul class="toc">
+  <li><a href="#install">Install and start</a></li>
+  <li><a href="#start">First steps</a></li>
+  <li><a href="#google">Connect Google</a></li>
+  <li><a href="#sync">Use Calendar and Classroom</a></li>
+  <li><a href="#backup">Backups and moving to another PC</a></li>
+  <li><a href="#update">Update or remove Planova</a></li>
+  <li><a href="#problems">Fix a problem</a></li>
+</ul>
+
+<h2 id="install">Install and start</h2>
+<ol>
+  <li><a href="https://github.com/ademmanai-lgt/planova-app/releases/download/v1.0.1/Planova-1.0.1-win-x64-portable.zip">Download the zip file</a>.</li>
+  <li>Right-click it, choose <strong>Extract All</strong>, and pick a folder you want to keep, such as Documents. Don't start Planova from inside the zip.</li>
+  <li>Open the extracted folder and double-click <strong>Planova.exe</strong>.</li>
+</ol>
+<p>For a shortcut, right-click <strong>Planova.exe</strong> and pin it to Start or the taskbar.</p>
+<h3 id="warning">If you see "Windows protected your PC"</h3>
+<p>Windows shows this because Planova doesn't have a paid signing certificate. If you downloaded it from this website, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+<p>To make sure the file is the original, open PowerShell in your download folder and run:</p>
+<pre><code>Get-FileHash .\Planova-1.0.1-win-x64-portable.zip</code></pre>
+<p>The result must match this SHA-256 value (capital letters don't matter):</p>
+<pre><code>489e1916c80216a3c734b9ce217f1e997f2777eef7992ca25453d31a5bf6f03a</code></pre>
+
+<h2 id="start">First steps</h2>
+<ol>
+  <li><strong>Add your courses.</strong> Create one per exam subject, with its exam date, difficulty and priority.</li>
+  <li><strong>Add chapters.</strong> Open a course, paste your syllabus, and estimate how long each chapter takes.</li>
+  <li><strong>Set your study time.</strong> In <strong>Settings &gt; Study &amp; planner</strong>, enter how much you can study each day.</li>
+  <li><strong>Plan your week.</strong> Add study sessions in <strong>Weekly Planner</strong> and drag them where they fit.</li>
+</ol>
+<p>The <strong>Dashboard</strong> then shows what to study next. Press <strong>Ctrl+K</strong> to search, <strong>Ctrl+N</strong> for a new task and <strong>Ctrl+Shift+N</strong> for a new study session.</p>
+
+<h2 id="google">Connect Google</h2>
+<p>This is optional. Planova can show and edit your Google Calendar events and import your Google Classroom assignments.</p>
+<div class="note">
+  <p><strong>Google has not reviewed Planova yet.</strong> Until then, the simple way works only for people Adem has added as test users. Everyone else can use their own free Google Cloud client.</p>
+</div>
+
+<h3 id="google-simple">The simple way, for test users</h3>
+<ol>
+  <li>In Planova, open <strong>Settings &gt; Integrations</strong>.</li>
+  <li>Tick <strong>Google Calendar</strong>, <strong>Google Classroom</strong> or both.</li>
+  <li>Click <strong>Connect Google account</strong>. Google's sign-in page opens in your browser.</li>
+  <li>Choose the Google account that was added as a test user.</li>
+  <li>Google warns that it hasn't verified the app. This is expected until the review is done. Click <strong>Continue</strong>.</li>
+  <li>Check the permissions, allow them, and go back to Planova. It now says <strong>Connected</strong>.</li>
+</ol>
+<p>If Google says <strong>Access blocked</strong>, your account is not a test user. Use your own client instead.</p>
+
+<h3 id="google-own">With your own Google Cloud client</h3>
+<p>Set this up once, in about 15 minutes. It is free and needs no payment card. Google sometimes renames its buttons, so yours may look slightly different.</p>
+<ol>
+  <li>Open the <a href="https://console.cloud.google.com/">Google Cloud console</a>, sign in, and create a <strong>New project</strong>, for example "My Planova".</li>
+  <li>Go to <strong>APIs &amp; Services &gt; Library</strong>. Search for <strong>Google Calendar API</strong> and click <strong>Enable</strong>. Do the same for <strong>Google Classroom API</strong> if you want Classroom.</li>
+  <li>Open <strong>Google Auth Platform</strong> (or <strong>OAuth consent screen</strong>) and fill in an app name and your email address. For the audience, choose <strong>External</strong>.</li>
+  <li>Under <strong>Audience</strong>, leave the status on <strong>Testing</strong> and add your own Google address to <strong>Test users</strong>.</li>
+  <li>Under <strong>Clients</strong>, create a client of type <strong>Desktop app</strong>. Copy the <strong>client ID</strong> and <strong>client secret</strong> right away, because Google shows the full secret only once.</li>
+  <li>In Planova, open <strong>Settings &gt; Integrations &gt; Advanced: use your own Google Cloud client</strong>. Paste both values and click <strong>Save client</strong>.</li>
+  <li>Tick the services you want, click <strong>Connect Google account</strong>, and sign in with the address you added as a test user. Google warns that the app isn't verified. It is your own client, so click <strong>Continue</strong>.</li>
+</ol>
+<p>Keep the client secret to yourself. Planova stores it encrypted on your computer.</p>
+
+<h3>Good to know</h3>
+<ul>
+  <li><strong>Google asks you to sign in again every 7 days</strong> while the project is in Testing. Click <strong>Reconnect Google</strong>. Your data stays.</li>
+  <li><strong>School accounts:</strong> your school can block apps like Planova. Only its administrator can allow them.</li>
+  <li><strong>This connection is new.</strong> Try it with an event you don't need before you edit or delete important ones.</li>
+</ul>
+
+<h2 id="sync">Use Calendar and Classroom</h2>
+<h3>Google Calendar</h3>
+<ul>
+  <li>In <strong>Settings &gt; Integrations</strong>, choose which calendars to show and which one receives your Planova items.</li>
+  <li>Your Google events appear in <strong>Calendar</strong> and count as busy time. Click one to edit or delete it. This also changes it in Google.</li>
+  <li>For study sessions, exams and deadlines, choose <strong>Never</strong>, <strong>Ask me</strong> or <strong>Always</strong> to decide whether they are added to Google Calendar.</li>
+  <li>If something changed in both places, open <strong>Google &gt; Conflicts</strong> and choose which version to keep.</li>
+</ul>
+<h3>Google Classroom</h3>
+<ul>
+  <li>Open <strong>Google &gt; Classroom</strong> to see your assignments. Select the ones you want and import them as tasks.</li>
+  <li>Planova can only read Classroom. Hand in your work in Classroom itself.</li>
+</ul>
+<h3 id="disconnect">Disconnect</h3>
+<p>Open <strong>Settings &gt; Integrations</strong> and choose <strong>Disconnect</strong>. Leave <strong>Also revoke Planova's access</strong> switched on to end the permission at Google. The <a href="privacy.html">privacy policy</a> explains what is deleted and what stays.</p>
+
+<h2 id="backup">Backups and moving to another PC</h2>
+<p>Planova makes automatic backups while it is open. You find everything in <strong>Settings &gt; Data &amp; backups</strong>:</p>
+<ul>
+  <li><strong>Back up now</strong> makes a backup right away.</li>
+  <li><strong>Restore</strong> goes back to an earlier backup. Planova first saves your current data, so you can undo it.</li>
+  <li><strong>Backup folder</strong> lets you keep backups somewhere else, such as a USB drive.</li>
+</ul>
+<h3>Move to another PC</h3>
+<ol>
+  <li>On the old PC, click <strong>Export data (JSON)</strong> and copy the file to the new PC.</li>
+  <li>On the new PC, install Planova and click <strong>Import data…</strong>. This replaces everything already in Planova there.</li>
+  <li>Connect Google again. Your sign-in is never part of an export.</li>
+</ol>
+<p>Exports and backups are not encrypted, so keep them somewhere safe.</p>
+
+<h2 id="update">Update or remove Planova</h2>
+<h3>Update</h3>
+<p>Planova doesn't update itself. Download the new zip from this website, close Planova, extract the zip to a new folder and start it from there. Your data is kept separately in <code>%APPDATA%\Planova</code>, so it is still there.</p>
+<h3>Coming from Adem Flow</h3>
+<p>Planova is the new name of Adem Flow. Close Adem Flow before you start Planova for the first time. Your data is copied, and the old folder stays as it was.</p>
+<h3>Remove</h3>
+<ol>
+  <li><a href="#disconnect">Disconnect Google</a> if you connected it, then close Planova.</li>
+  <li>Delete the folder you extracted.</li>
+  <li>To delete your study data too, press <strong>Windows+R</strong>, enter <code>%APPDATA%</code>, and delete the <strong>Planova</strong> folder. This can't be undone and also deletes backups stored there.</li>
+</ol>
+
+<h2 id="problems">Fix a problem</h2>
+<h3>Planova doesn't start</h3>
+<p>Make sure you extracted the whole zip, and start <strong>Planova.exe</strong> from the extracted folder. The other files in that folder must stay next to it.</p>
+<h3>Google says "Access blocked"</h3>
+<p>Your Google account isn't a test user for the client you are using. <a href="#google-own">Use your own client</a> and add your address under <strong>Test users</strong>. For a school account, the school may have blocked the app.</p>
+<h3>"Permission needed" next to a service</h3>
+<p>That permission wasn't ticked on Google's page. Click <strong>Grant access for new services</strong> and allow it.</p>
+<h3>"Reconnect needed"</h3>
+<p>Google ended the sign-in, which happens every 7 days in Testing. Click <strong>Reconnect Google</strong>.</p>
+<h3>An error for Calendar or Classroom only</h3>
+<p>With your own client, check that the API for that service is enabled in your Google Cloud project.</p>
+<h3>No reminders</h3>
+<p>Planova must be open to show reminders. Also check <strong>Settings &gt; Notifications</strong>, your quiet hours, and Windows' own notification settings.</p>
+<h3>Something else</h3>
+<p>Describe the problem on the <a href="https://github.com/ademmanai-lgt/planova-app/issues">Planova issues page</a>. You need a GitHub account, and everyone can read it, so leave out personal information.</p>
+</main>
+<footer>
+  © 2026 Adem Manai · <a href="guide.html">Guide</a> · <a href="privacy.html">Privacy policy</a> · <a href="license.html">License agreement</a> · <a href="https://github.com/ademmanai-lgt/planova-app/issues">Report a problem</a><br>
+  Google Calendar and Google Classroom are trademarks of Google LLC. Planova is not made or endorsed by Google.
+</footer>
+</body>
+</html>
